@@ -1,0 +1,10 @@
+{
+  "name": "dkny-watch-store-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive front-end DKNY watch storefront demo",
+  "scripts": {
+    "test": "node tests/verify-project.mjs",
+    "start": "python3 -m http.server 8000"
+  }
+}
